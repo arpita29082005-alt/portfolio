@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dataset Handler</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dataset Management</h1>
+
+        <!-- Upload Section -->
+        <div class="card">
+            <h2>Upload Dataset</h2>
+            <input type="file" id="fileUpload">
+            <button>Upload</button>
+        </div>
+
+        <!-- Dataset List -->
+        <div class="card">
+            <h2>Available Datasets</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Size</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>sales.csv</td>
+                        <td>2MB</td>
+                        <td>2026-03-20</td>
+                        <td><button class="delete">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td>users.json</td>
+                        <td>1MB</td>
+                        <td>2026-03-18</td>
+                        <td><button class="delete">Delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>
